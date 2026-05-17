@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sweet Delights Bakery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            margin: 0 5px;
+            transition: background 0.3s;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: #ff6b6b;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .about-section {
+            background: #fff9f0;
+            padding: 50px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+
+        .about-section h2 {
+            font-size: 2.5em;
+            color: #ff6b6b;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about-section p {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .story {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .story h3 {
+            font-size: 2em;
+            color: #ff6b6b;
+            margin-bottom: 20px;
+        }
+
+        .story p {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .value-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .value-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .value-card h4 {
+            color: #ff6b6b;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .value-card p {
+            color: #666;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🧁 Sweet Delights Bakery</h1>
+        <p>Freshly Baked with Love Every Day</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Our Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="about-section">
+            <h2>About Sweet Delights Bakery</h2>
+            <p>Welcome to Sweet Delights Bakery! For over 20 years, we've been serving our community with the finest baked goods made from scratch daily.</p>
+            <p>Our master bakers use only the highest quality ingredients to create treats that bring joy to every occasion.</p>
+        </div>
+
+        <div class="story">
+            <h3>Our Story</h3>
+            <p>Sweet Delights Bakery was founded in 2005 by Maria Rodriguez, a passionate baker who learned the art of baking from her grandmother in a small village. Maria's dream was to share her family's traditional recipes with the world, combined with her own creative touches.</p>
+            <p>What started as a small neighborhood bakery has grown into a beloved community institution. Despite our growth, we've never forgotten our roots. Every loaf of bread, every pastry, and every cake is still made with the same care and attention to detail that Maria's grandmother taught her decades ago.</p>
+            <p>Today, our team of skilled bakers continues Maria's legacy, waking up before dawn each day to ensure that everything we serve is fresh, delicious, and made with love.</p>
+        </div>
+
+        <div class="story">
+            <h3>Our Values</h3>
+            <div class="values">
+                <div class="value-card">
+                    <div class="value-icon">🌟</div>
+                    <h4>Quality</h4>
+                    <p>We never compromise on the quality of our ingredients or our baking process</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h4>Community</h4>
+                    <p>We're proud to be part of this neighborhood and give back whenever we can</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">💚</div>
+                    <h4>Sustainability</h4>
+                    <p>We source locally and minimize waste to protect our environment</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h4>Innovation</h4>
+                    <p>While respecting tradition, we love to experiment with new flavors and techniques</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sweet Delights Bakery. All rights reserved.</p>
+    </footer>
+</body>
+</html>

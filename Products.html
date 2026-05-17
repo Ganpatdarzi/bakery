@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Sweet Delights Bakery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            margin: 0 5px;
+            transition: background 0.3s;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: #ff6b6b;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-title h2 {
+            font-size: 2.5em;
+            color: #ff6b6b;
+            margin-bottom: 15px;
+        }
+
+        .page-title p {
+            font-size: 1.1em;
+            color: #666;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .product-image {
+            background: linear-gradient(135deg, #ffd89b, #ff6b6b);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4em;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .product-info p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.3em;
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🧁 Sweet Delights Bakery</h1>
+        <p>Freshly Baked with Love Every Day</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Our Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="page-title">
+            <h2>Our Delicious Products</h2>
+            <p>Explore our wide selection of freshly baked treats</p>
+        </div>
+
+        <div class="products">
+            <div class="product-card">
+                <div class="product-image">🍰</div>
+                <div class="product-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich, moist chocolate cake with creamy frosting</p>
+                    <div class="price">$25.99</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🥐</div>
+                <div class="product-info">
+                    <h3>Fresh Croissants</h3>
+                    <p>Buttery, flaky croissants baked fresh daily</p>
+                    <div class="price">$3.50</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍪</div>
+                <div class="product-info">
+                    <h3>Cookie Assortment</h3>
+                    <p>A dozen of our famous homemade cookies</p>
+                    <div class="price">$12.99</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🥖</div>
+                <div class="product-info">
+                    <h3>Artisan Bread</h3>
+                    <p>Crusty sourdough bread made with traditional methods</p>
+                    <div class="price">$6.50</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🧁</div>
+                <div class="product-info">
+                    <h3>Cupcakes</h3>
+                    <p>Variety of flavors with delicious toppings</p>
+                    <div class="price">$4.25</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🥧</div>
+                <div class="product-info">
+                    <h3>Fruit Pies</h3>
+                    <p>Seasonal fruit pies with homemade crust</p>
+                    <div class="price">$18.99</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍩</div>
+                <div class="product-info">
+                    <h3>Glazed Donuts</h3>
+                    <p>Light and fluffy donuts with sweet glaze</p>
+                    <div class="price">$2.50</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🥯</div>
+                <div class="product-info">
+                    <h3>Fresh Bagels</h3>
+                    <p>New York style bagels in various flavors</p>
+                    <div class="price">$1.99</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🍮</div>
+                <div class="product-info">
+                    <h3>Custard Tarts</h3>
+                    <p>Creamy custard in buttery pastry shells</p>
+                    <div class="price">$4.99</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sweet Delights Bakery. All rights reserved.</p>
+    </footer>
+</body>
+</html>
